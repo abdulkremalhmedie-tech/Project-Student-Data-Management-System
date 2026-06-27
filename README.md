@@ -76,10 +76,4 @@ git clone https://github.com/yourusername/project-name.git
 
 ## Author
 
-**Abdulkarim [Your Last Name]**
-
-Bachelor of Data Analytics
-
-GitHub: https://github.com/yourusername
-
-LinkedIn: https://linkedin.com/in/yourprofile
+**Abdulkarim 
